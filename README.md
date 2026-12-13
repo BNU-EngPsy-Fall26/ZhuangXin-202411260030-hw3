@@ -9,8 +9,7 @@
 
 [学习首页](index.html) · [导师评测台](eval.html#compare/K06) · [题目与评分量规](eval.html#bank/K06)　｜　课程公开项目码 `XZQU46`
 
-**在线体验** ·[ GitHub Pages 公开地址待部署后填入](https://bnu-engpsy-fall26.github.io/ZhuangXin-202411260030-hw3/)
-
+**在线体验** ·https://bnu-engpsy-fall26.github.io/ZhuangXin-202411260030-hw3/
 ![学习首页，中央入口通往知识地图，顶部可进入学习进度、导师评测和可用性报告](截图/首页.png)
 
 ## 1. 学习任务与知识地图
